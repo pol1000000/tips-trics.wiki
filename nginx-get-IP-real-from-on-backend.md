@@ -10,7 +10,6 @@ backend ip - 172.16.2.1/24 (address can be White IP-address also)
 
 
 ```
-#!c
           proxy_set_header Host $http_host;
           proxy_set_header X-Real-IP $remote_addr;
           proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
@@ -22,7 +21,6 @@ backend ip - 172.16.2.1/24 (address can be White IP-address also)
 
 
 ```
-#!c
           server {
               listen      80;
               server_name bla-bla.com;
@@ -45,7 +43,6 @@ backend ip - 172.16.2.1/24 (address can be White IP-address also)
 
 
 ```
-#!c
           server {
               listen      80;
               server_name bla-bla.com;
